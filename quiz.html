@@ -1,0 +1,59 @@
+<!DOCTYPE html> 
+<html>
+    <head>
+        <tittle> Quiz application </tittle>
+
+    </head>
+    <body>
+        <h2>What is 100+1 ?</h2>
+        <input type="radio" name="Question1">2<br>
+        <input type="radio" name="Question1" id="correct1"> 101<br>
+        <input type="radio" name="Question1">25<br>
+        <input type="radio" name="Question1">54<br>
+       
+        <h2>What is 50+5 ?</h2>
+        <input type="radio" name="Question2">2<br>
+        <input type="radio" name="Question2" id="correct2">55<br>
+        <input type="radio" name="Question2">25<br>
+        <input type="radio" name="Question2">54<br>
+
+         <h2>What is 10+67 ?</h2>
+        <input type="radio" name="Question3" id="correct3">77<br>
+        <input type="radio" name="Question3">101<br>
+        <input type="radio" name="Question3">28<br>
+        <input type="radio" name="Question3">54<br>
+
+        <input type="submit" name="submit" value="submitQuiz" onclick="result()">
+            <script>
+                function result(){
+                    var score = 0;
+                    if(document.getElementById('correct1').checked){
+                        score++;
+                       
+
+                    }
+
+                        if(document.getElementById('correct2').checked){
+                        score++;
+                      
+
+                    }
+
+
+
+                    if(document.getElementById('correct3').checked){
+                        score++;
+                       
+
+                    }
+
+
+
+                    document.write("your score is "+score)
+
+                }
+            </script>
+
+    </body>
+
+</html>
